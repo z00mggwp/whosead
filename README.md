@@ -2,6 +2,10 @@
 
 A full screen ad pops up on your Android phone, and you did not even open an app. Which one was it? `whosead` names it, and the button to uninstall it is right below.
 
+![whosead names Super Flashlight as the app behind the ad](docs/phone.png)
+
+(Super Flashlight is made up. It is the app that the tests use.)
+
 ## Use it
 
 1. Download `whosead.apk` from [Releases](https://github.com/z00mggwp/whosead/releases) on your phone and open it. Android 8 or newer.
@@ -9,6 +13,8 @@ A full screen ad pops up on your Android phone, and you did not even open an app
 3. The next time an ad pops up, close it and open whosead.
 
 The app has no internet permission, so the list cannot leave your phone. Nothing runs in the background: Android keeps the list by itself, so ads from before the installation are found too.
+
+Android warns about every app that is not from the Play Store. The file is built by GitHub from this code, and `SHA256SUMS` lets you check it. A newer version may ask you to uninstall the old one first.
 
 ## How it knows
 

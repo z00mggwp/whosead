@@ -37,7 +37,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {name: apks, path: out}
       - name: Start the emulator
+        env: {ANDROID_AVD_HOME: /home/runner/avd}
+        timeout-minutes: 7
         run: |
+          mkdir -p "$ANDROID_AVD_HOME"
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           T=$ANDROID_HOME/cmdline-tools/latest/bin; I="system-images;android-${{ matrix.api }};default;x86_64"
@@ -45,7 +48,12 @@ jobs:
           echo no | $T/avdmanager create avd -n phone -k "$I" -d pixel_5
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
           nohup $ANDROID_HOME/emulator/emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > emulator.log 2>&1 &
-          timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          for i in $(seq 120); do
+            [ "$(timeout 5 $ANDROID_HOME/platform-tools/adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && exit 0
+            kill -0 $! || break
+            sleep 2
+          done
+          tail -40 emulator.log; exit 1
       - run: bash emulator-test.sh out/whosead.apk out/badapp.apk pictures
       - if: always()
         uses: actions/upload-artifact@v4

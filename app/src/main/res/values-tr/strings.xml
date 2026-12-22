@@ -1,0 +1,21 @@
+<resources>
+    <string name="ask_title">Durup dururken reklam çıktı. Kim yaptı?</string>
+    <string name="ask_text">Android, hangi uygulamanın ne zaman ekranda olduğunu hatırlar. İzin verirsen whosead bu listeyi okur. Liste telefonunda kalır: uygulamanın internet erişimi yok.</string>
+    <string name="ask_steps">Açılacak sayfada whosead\'i seçip izni aç. Sonra buraya dön.</string>
+    <string name="ask_button">Ayarları aç</string>
+    <string name="found_one">Bunu yapan bu</string>
+    <string name="found_many">Bunu yapanlar bunlar</string>
+    <string name="look_title">Şuna bir bak</string>
+    <string name="none_title">Reklam yakalanmadı</string>
+    <string name="none_text">Bir dahaki reklamda onu kapat ve hemen whosead\'i aç. Aşağıdaki liste ekranda nelerin olduğunu gösteriyor.</string>
+    <string name="why_ad">Sen uygulamayı açmadan, saat %1$s\'de reklamı çıktı.</string>
+    <string name="why_hidden">Saat %1$s\'de ekrana geldi ve ana ekranında simgesi yok.</string>
+    <string name="times">Son 24 saatte %1$d kez</string>
+    <string name="uninstall">Kaldır</string>
+    <string name="info">Uygulama bilgisi</string>
+    <string name="timeline">Son 24 saatte ekranda olanlar</string>
+    <string name="empty">Henüz bir şey yok. Telefonunu biraz kullanıp geri gel.</string>
+    <string name="tag_ad">reklam</string>
+    <string name="tag_hidden">simgesiz</string>
+    <string name="tag_over">%1$s üstünde</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="ground">#13101F</color>
+    <color name="ink">#F1EEFC</color>
+    <color name="soft">#ABA4C6</color>
+    <color name="line">#342E4C</color>
+    <bool name="light">false</bool>
+</resources>

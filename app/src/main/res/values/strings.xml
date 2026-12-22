@@ -1,0 +1,21 @@
+<resources>
+    <string name="ask_title">An ad popped up. Who was it?</string>
+    <string name="ask_text">Android remembers which app was on the screen, and when. With your permission, whosead reads that list. It stays on this phone: the app has no internet access.</string>
+    <string name="ask_steps">On the next page, choose whosead and switch it on. Then come back.</string>
+    <string name="ask_button">Open the settings</string>
+    <string name="found_one">This one did it</string>
+    <string name="found_many">These did it</string>
+    <string name="look_title">Take a look at this</string>
+    <string name="none_title">No ad caught</string>
+    <string name="none_text">When the next one pops up, close it and open whosead right away. The list below shows what was on the screen.</string>
+    <string name="why_ad">Its ad came up at %1$s without you opening the app.</string>
+    <string name="why_hidden">It came up at %1$s and has no icon on your home screen.</string>
+    <string name="times">%1$d times in the last 24 hours</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="info">App info</string>
+    <string name="timeline">On the screen in the last 24 hours</string>
+    <string name="empty">Nothing yet. Use your phone for a moment and come back.</string>
+    <string name="tag_ad">ad</string>
+    <string name="tag_hidden">no icon</string>
+    <string name="tag_over">over %1$s</string>
+</resources>

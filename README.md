@@ -1,3 +1,5 @@
+> **Note:** This project is no longer actively developed. The code and releases stay available.
+
 # whosead
 
 A full screen ad pops up on your Android phone, and you did not even open an app. Which one was it? `whosead` names it, and the button to uninstall it is right below.
